@@ -1,0 +1,966 @@
+{
+  "date": "2026-12-29 MSK",
+  "sources": [
+    {
+      "id": "01",
+      "kind": "турнир",
+      "author": "IYPT",
+      "date": "2027",
+      "title": "IYPT 2027 Problems · 15. Cold drink",
+      "url": "https://iypt.org/iypt-2027-problems/",
+      "check": "Текст №15",
+      "note": "Два критерия для напитка. Слово can оставляет возможность замедления. Вид спирта и предел времени свободны."
+    },
+    {
+      "id": "02",
+      "kind": "турнир",
+      "author": "ТЮФ России",
+      "date": "17.07.2026",
+      "title": "15. Охлаждение напитка",
+      "url": "https://iypt.ru/%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8/2026/15-%D0%BE%D1%85%D0%BB%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D0%BF%D0%B8%D1%82%D0%BA%D0%B0/",
+      "check": "Текст и рекомендации в индексе",
+      "note": "Пять уровней, три повтора, несколько датчиков. Это совет для проекта. Демо описано без кривых."
+    },
+    {
+      "id": "03",
+      "kind": "турнир",
+      "author": "CaYPT",
+      "date": "2027",
+      "title": "CaYPT 2027 References",
+      "url": "https://caypt.org/student-resources/caypt-2027-references/",
+      "check": "Индекс",
+      "note": "№15 имеет отдельную карточку. Проценты готовности не характеризуют достоверность."
+    },
+    {
+      "id": "04",
+      "kind": "турнир",
+      "author": "CaYPT",
+      "date": "2027",
+      "title": "15. Cold drink",
+      "url": "https://caypt.org/student-resources/caypt-2027-references/15-cold-drink/",
+      "check": "Страница целиком",
+      "note": "Четыре обсуждения и Thermal conduction. В разделах демонстраций и статей ссылок не видно. Для выбора вопросов."
+    },
+    {
+      "id": "05",
+      "kind": "турнир",
+      "author": "NZ Young Physicists’ Trust",
+      "date": "2027",
+      "title": "NZYPT 2027 problems",
+      "url": "https://iypt.org.nz/?page_id=458",
+      "check": "Национальный список",
+      "note": "Локальный №7. Искать также по этому номеру. Опыт в перечне не описан."
+    },
+    {
+      "id": "06",
+      "kind": "турнир",
+      "author": "GYPT",
+      "date": "2027",
+      "title": "15 Cold drink",
+      "url": "https://www.gypt.org/aufgaben/15-cold-drink.html",
+      "check": "Условие и Leitfragen",
+      "note": "Направляющие вопросы о механизмах и скорости. Готовых значений коэффициентов нет."
+    },
+    {
+      "id": "07",
+      "kind": "указатель",
+      "author": "IYPT Reference Kit",
+      "date": "16.07.2026",
+      "title": "Kit for 2027, first day draft",
+      "url": "https://www.kit.ilyam.org/",
+      "check": "Датированная запись в поиске",
+      "note": "Указатель выпусков и оговорка о неофициальном статусе. Сам сборник см. [08]."
+    },
+    {
+      "id": "08",
+      "kind": "указатель",
+      "author": "I. Martchenko, N. Karpenko-Chernikov, A. Zinkevich, A. Mirkin",
+      "date": "2026",
+      "title": "Preparation to the Young Physicists’ Tournaments’ 2027",
+      "url": "https://tmfcr.cz/40/pdf/kit.pdf",
+      "check": "PDF, с. 75–80, 16.07.2026",
+      "note": "Библиография №15. Зеркало StudyLib отдельно не считалось. Маршрут к [18–26] и демонстрациям."
+    },
+    {
+      "id": "09",
+      "kind": "видео",
+      "author": "IYPT Sweden",
+      "date": "19.08.2026",
+      "title": "IYPT 2027 - 15 Cold Drink",
+      "url": "https://www.youtube.com/watch?v=a8VxgY6PyOg",
+      "check": "YouTube · описание",
+      "note": "Автор обозначает ролик как демонстрацию. В описании дано условие. Нельзя восстановить измерения."
+    },
+    {
+      "id": "10",
+      "kind": "видео",
+      "author": "Bai’s IYPT Physics Lab",
+      "date": "07.08.2026",
+      "title": "IYPT 2027 15. Cold drink (Competition Materials)",
+      "url": "https://www.youtube.com/watch?v=n7OioHC6vzw",
+      "check": "YouTube · описание",
+      "note": "Анонс платных слайдов и COMSOL. Содержание расчёта и валидация недоступны."
+    },
+    {
+      "id": "11",
+      "kind": "видео",
+      "author": "Bai’s IYPT Physics Lab",
+      "date": "13.11.2026",
+      "title": "IYPT 2027 Q15: Cold Drink / Coldest Bath or Fastest Cooling?",
+      "url": "https://www.youtube.com/watch?v=3yPHdPo54x4",
+      "check": "YouTube · описание и главы",
+      "note": "01:42 активность, 06:05 конечная ванна, 10:38 оценка максимума, 11:16 сходимость. Разбор модели, опыт не подтверждён."
+    },
+    {
+      "id": "12",
+      "kind": "видео",
+      "author": "Bilibili · контакт SistineJi, имя канала не подтверждено",
+      "date": "02.08.2026",
+      "title": "15. 冷化饮品 Cold drink IYPT 2027",
+      "url": "https://www.bilibili.com/video/BV1qA3X63EDD/",
+      "check": "Bilibili · карточка, 01:02",
+      "note": "Китайский анонс материалов. Контакт совпадает с №10, независимость и совпадение кадров не установлены."
+    },
+    {
+      "id": "13",
+      "kind": "опыт",
+      "author": "Kristian Solheim Thinn · SINTEF",
+      "date": "2025",
+      "title": "What’s the most efficient way to cool a drink?",
+      "url": "https://blog.sintef.com/energy/efficient-way-to-cool-a-drink/",
+      "check": "Текст, таблицы и подписи",
+      "note": "Вода, центральная термопара, банка 0,33 л и бутылка 1,5 л. Лучший ориентир для проверки времени. Нет ряда температур ванны."
+    },
+    {
+      "id": "14",
+      "kind": "отчёт",
+      "author": "RAPIDCOOL · EU CORDIS",
+      "date": "2014",
+      "title": "Development of a Rapid Cooling technology for commercial refrigeration applications",
+      "url": "https://cordis.europa.eu/project/id/262101/reporting",
+      "check": "Итоговый отчёт, цели и результаты",
+      "note": "Вода 0 °C, погружение и прерывистое вращение. Для 330 мл сообщено менее 50 с. Нет полной кривой для сопоставления."
+    },
+    {
+      "id": "15",
+      "kind": "опыт",
+      "author": "Ph. Didierjean, A. Balestra",
+      "date": "2021",
+      "title": "Comment réfrigérer une canette en moins de trois minutes",
+      "url": "https://culturesciencesphysique.ens-lyon.fr/pdf/cool-can.pdf#page=4",
+      "check": "PDF в индексе, с. 1–5, табл. 1, версия 2024",
+      "note": "В центре 330 мл воды до 5 °C. Две ванны, с перемешиванием внутри и без. Нет статистики повторов."
+    },
+    {
+      "id": "16",
+      "kind": "опыт",
+      "author": "Matt Knight · Which?",
+      "date": "07.07.2026",
+      "title": "What’s the fastest way to chill your World Cup beer?",
+      "url": "https://www.which.co.uk/news/article/whats-the-fastest-way-to-chill-your-beer-aNNVX3F716C8",
+      "check": "Статья и итоговая таблица",
+      "note": "Бутылка пива, 1 кг льда, 0 или 100 г соли. Конечные точки через 30 минут. Объём воды и динамика не заданы."
+    },
+    {
+      "id": "17",
+      "kind": "опыт",
+      "author": "Thomas A. Parque · CSSF",
+      "date": "2006",
+      "title": "Just Cool It! · J1531",
+      "url": "https://csef.usc.edu/History/2006/Projects/J15.pdf#page=31",
+      "check": "Резюме, PDF с. 31",
+      "note": "Две серии с четырьмя средами. Дроблёный лёд с водой и солью дал 7 °C за 2,5 мин. Нет масс и точного старта."
+    },
+    {
+      "id": "18",
+      "kind": "статья",
+      "author": "A. Goldmann, B. Yavari, D. Sklar",
+      "date": "2026",
+      "title": "Effect of Ice Consistency and Sodium Chloride Additives on Cooling Speed and Final Temperature for Cold Water–Ice Immersion in Heat Stroke",
+      "url": "https://doi.org/10.5811/westjem.48490",
+      "check": "PDF, с. 286–290, методы, результаты, подпись",
+      "note": "Готовят ванну, без банки. Важны первые 100 с. Одинаковый объём льда не обеспечивает равной массы."
+    },
+    {
+      "id": "19",
+      "kind": "статья",
+      "author": "R. T. Bailey, W. L. Elban",
+      "date": "2008",
+      "title": "Thermal Performance of Aluminum and Glass Beer Bottles",
+      "url": "https://doi.org/10.1080/01457630801922535",
+      "check": "Аннотация в индексе",
+      "note": "Близкое поведение на воздухе. Преимущество алюминия в ледяной воде предсказано расчётом. Нельзя переносить коэффициент из воздуха."
+    },
+    {
+      "id": "20",
+      "kind": "статья",
+      "author": "T. R. Johnson и соавт.",
+      "date": "2022",
+      "title": "A Low-Cost and Simple Demonstration of Freezing Point Depression and Colligative Properties with Common Salts and Ice Cream",
+      "url": "https://doi.org/10.1021/acs.jchemed.2c00626",
+      "check": "Аннотация PubMed",
+      "note": "Пять растворов и учебная демонстрация. Подходит для отдельной криоскопии. Мороженое меняет фазу."
+    },
+    {
+      "id": "21",
+      "kind": "статья",
+      "author": "M. Chen и соавт.",
+      "date": "2019",
+      "title": "Derivation and Experimental Verification of Colligative Equations of Dilute Strong Electrolyte Solution",
+      "url": "https://doi.org/10.3866/PKU.DXHX201804041",
+      "check": "Китайская и английская аннотации",
+      "note": "Гиббс–Дюгем и опыт с разбавленным NaCl. Непригодно для прямой экстраполяции к эвтектике."
+    },
+    {
+      "id": "22",
+      "kind": "статья",
+      "author": "P. Cézac и соавт.",
+      "date": "2009",
+      "title": "Description of Ice Slurry Composition and Enthalpy Calculation from GE Models: Application to Water-Ethanol Systems",
+      "url": "https://doi.org/10.1080/00986440802484507",
+      "check": "Аннотация издателя",
+      "note": "Модель избыточной энергии Гиббса объединяет энтальпию и фазовый состав. Параметры для соли не установлены."
+    },
+    {
+      "id": "23",
+      "kind": "статья",
+      "author": "K. Takaizumi, T. Wakabayashi",
+      "date": "1997",
+      "title": "The freezing process in methanol-, ethanol-, and propanol-water systems as revealed by differential scanning calorimetry",
+      "url": "https://doi.org/10.1007/BF02768051",
+      "check": "Аннотация PDF Университета Орегона",
+      "note": "Метастабильные фазы при охлаждении. Не отождествлять появление кристалла с ликвидусом. Бинарные смеси."
+    },
+    {
+      "id": "24",
+      "kind": "статья",
+      "author": "R. J. Bodnar",
+      "date": "1993",
+      "title": "Revised equation and table for determining the freezing point depression of H2O-NaCl solutions",
+      "url": "https://doi.org/10.1016/0016-7037(93)90378-A",
+      "check": "Аннотация и уравнение (1) в индексе",
+      "note": "Эмпирическая массовая солёность по депрессии. Только ледяная ветвь водного NaCl, нет кинетики."
+    },
+    {
+      "id": "25",
+      "kind": "статья",
+      "author": "G. Perron и соавт.",
+      "date": "1978",
+      "title": "Thermodynamics of the salting effect. Free energies, enthalpies, entropies, heat capacities, and volumes of the ternary systems electrolyte–alcohol–water at 25 °C",
+      "url": "https://doi.org/10.1139/v78-089",
+      "check": "Фрагмент аннотации и [08]",
+      "note": "Парные взаимодействия в тройных смесях. Условия 25 °C, нет основания так вычислять температуру льда."
+    },
+    {
+      "id": "26",
+      "kind": "статья",
+      "author": "J. E. Desnoyers и соавт.",
+      "date": "1976",
+      "title": "Salting out of alcohols by alkali halides at the freezing temperature",
+      "url": "https://doi.org/10.1007/BF00643453",
+      "check": "Библиография [08] и название в индексе",
+      "note": "Кандидат для проверки взаимодействий на линии замерзания. Конкретный состав и числа не проверены."
+    },
+    {
+      "id": "27",
+      "kind": "статья",
+      "author": "V. A. Drebushchak, A. G. Ogienko, A. S. Yunoshev",
+      "date": "2017",
+      "title": "Metastable eutectic melting in the NaCl-H2O system",
+      "url": "https://doi.org/10.1016/j.tca.2016.12.004",
+      "check": "Аннотация и ThermoML",
+      "note": "Различены стабильная эвтектика −21,1 °C и метастабильное плавление около −27 °C в ДСК. Это разные режимы."
+    },
+    {
+      "id": "28",
+      "kind": "статья",
+      "author": "F. Farelo, A. M. C. Lopes, M. I. Ferra",
+      "date": "2004",
+      "title": "Solubilities of Sodium Chloride and Potassium Chloride in Water + Ethanol Mixtures from (298 to 323) K",
+      "url": "https://doi.org/10.1021/je049782s",
+      "check": "Аннотация и наборы NIST ThermoML",
+      "note": "Растворимость NaCl, до 20 масс. % спирта в растворителе. Ниже нуля диапазон не проверен."
+    },
+    {
+      "id": "29",
+      "kind": "справочник",
+      "author": "Equistar Chemicals",
+      "date": "2003",
+      "title": "Ethyl Alcohol Handbook · Freezing Points of Ethyl Alcohol-Water Mixtures",
+      "url": "https://pay.perfumeprojects.com/perfume/technology/Ethyl_Alcohol_Handbook_Equistar.pdf#page=62",
+      "check": "PDF с. 62, шкалы и табличный фрагмент",
+      "note": "Температура в °C и °F, массовая и объёмная шкалы. Использованы только массовые доли. Соли нет."
+    },
+    {
+      "id": "30",
+      "kind": "демо",
+      "author": "Harvard Natural Sciences Lecture Demonstrations",
+      "date": "б. г.",
+      "title": "Mixing Ethanol and Water",
+      "url": "https://sciencedemonstrations.fas.harvard.edu/presentations/mixing-ethanol-and-water",
+      "check": "Текст демонстрации в индексе",
+      "note": "При смешении равных объёмов воды и чистого спирта наблюдали нагрев и сжатие. Масштаб нельзя переносить на холодный рассол."
+    },
+    {
+      "id": "31",
+      "kind": "методика",
+      "author": "C. Hurley, J. Schooley · NBS",
+      "date": "1984",
+      "title": "Calibration of temperature measurement systems installed in buildings",
+      "url": "https://doi.org/10.6028/NBS.BSS.153",
+      "check": "Карточка NIST и фрагмент PDF, с. 29",
+      "note": "Погружение в дроблёный чистый лёд для проверки нуля. Динамика конкретного щупа требует отдельного теста."
+    },
+    {
+      "id": "32",
+      "kind": "справка",
+      "author": "University of Maryland",
+      "date": "2003",
+      "title": "Physics 117 · Quiz 4, p. 2",
+      "url": "https://physics.umd.edu/courses/Phys117/Liberati/Solutions/Quiz6Sol.pdf#page=2",
+      "check": "Условие и константы в индексе",
+      "note": "Вода 4186, лёд 2090 Дж/(кг·К), плавление 334 кДж/кг. Для растворов нужны поправки."
+    },
+    {
+      "id": "33",
+      "kind": "безопасность",
+      "author": "CDC / NIOSH",
+      "date": "2019",
+      "title": "Pocket Guide to Chemical Hazards · Ethyl alcohol",
+      "url": "https://www.cdc.gov/Niosh/npg/npgd0262.html",
+      "check": "Карточка вещества",
+      "note": "Температура вспышки 55 °F, класс IB. Это этанол, свойства разбавленной смеси проверяют отдельно."
+    },
+    {
+      "id": "34",
+      "kind": "безопасность",
+      "author": "Boston University Medical Campus",
+      "date": "2013",
+      "title": "Dangerous YouTube Challenges: Fun or Deadly?",
+      "url": "https://www.bumc.bu.edu/2013/07/18/dangerous-youtube-challenges-fun-or-deadly/",
+      "check": "Текст в индексе",
+      "note": "Прямой контакт кожи со льдом и солью вызывает холодовые повреждения. Безопасной выдержки не задаёт."
+    },
+    {
+      "id": "35",
+      "kind": "безопасность",
+      "author": "Cintia Baio · Tilt / FAPESP",
+      "date": "2020",
+      "title": "Não encosta! Por que a garrafa estoura no freezer? Pode “regelar” bebida?",
+      "url": "https://namidia.fapesp.br/nao-encosta-por-que-a-garrafa-estoura-no-freezer-pode-regelar-bebida/247051",
+      "check": "Португальский текст",
+      "note": "Расширение при замерзании и риск разрыва. Нет предела прочности конкретной тары."
+    },
+    {
+      "id": "36",
+      "kind": "методика",
+      "author": "Andrew Olson · Science Buddies",
+      "date": "2026",
+      "title": "What’s the Fastest Way to Cool a Soda?",
+      "url": "https://www.sciencebuddies.org/science-fair-projects/project-ideas/Phys_p057/physics/fastest-way-to-cool-a-soda",
+      "check": "Протокол, редакция 22.10",
+      "note": "Контроль начального состояния, периодические замеры. Предложенные 5 мин могут пропустить весь быстрый процесс."
+    },
+    {
+      "id": "37",
+      "kind": "демо",
+      "author": "Emma Vanstone · Science Sparks",
+      "date": "2018",
+      "title": "How to cool a drink with ice and salt",
+      "url": "https://www.science-sparks.com/how-to-cool-a-drink-quickly/",
+      "check": "Инструкция, обновление 2026",
+      "note": "Соль горстью и перемешивание. Для повтора взвесить соль, измерять также содержимое."
+    },
+    {
+      "id": "38",
+      "kind": "видео",
+      "author": "GetAClass - Physics in experiments",
+      "date": "14.07.2026",
+      "title": "Как замерзает антифриз?",
+      "url": "https://www.youtube.com/watch?v=6li7W0_ArQ0",
+      "check": "YouTube · описание",
+      "note": "Пример нелинейности фазовой диаграммы. Вода и этиленгликоль, к этанолу числа не относятся."
+    },
+    {
+      "id": "39",
+      "kind": "видео",
+      "author": "LudVic",
+      "date": "11.10.2019",
+      "title": "Esperimento Ghiaccio e Sale (Raffredda Bibite)",
+      "url": "https://www.youtube.com/watch?v=uIrJtkRhH44",
+      "check": "YouTube · описание",
+      "note": "Внешняя ванна, контакт и плавление. Долю от всей загрузки нельзя считать солёностью жидкости."
+    },
+    {
+      "id": "40",
+      "kind": "архив",
+      "author": "IYPT Archive",
+      "date": "2000",
+      "title": "13th IYPT · 15. Cooling water",
+      "url": "https://archive.iypt.org/problems/",
+      "check": "Условие и год",
+      "note": "Два открытых стакана в комнате. Сходна постановка вопроса о пересечении кривых. Нет внешней бани."
+    },
+    {
+      "id": "41",
+      "kind": "пособие",
+      "author": "U.S. Department of Energy",
+      "date": "1992, код издания",
+      "title": "DOE Fundamentals Handbook, Thermodynamics, Heat Transfer, and Fluid Flow, Vol. 2 · DOE-HDBK-1012/2-92",
+      "url": "https://pages.mtu.edu/~jstallen/courses/MEEM4200/lectures/thermo_review/DOE_HDBK-1012_2-92.pdf#page=45",
+      "check": "Фрагмент PDF в индексе, с. 45",
+      "note": "Различие h и U и влияние температуры. Плоское приближение для тонкой стенки. Нет готового h банки."
+    },
+    {
+      "id": "42",
+      "kind": "статья",
+      "author": "S. L. Braga, R. Viskanta",
+      "date": "1992",
+      "title": "Transient natural convection of water near its density extremum in a rectangular cavity",
+      "url": "https://doi.org/10.1016/0017-9310(92)90253-O",
+      "check": "Аннотация и библиографические записи",
+      "note": "Одна стенка при 0 °C, другая при 8–20 °C. Инверсия плотности меняет течение. Геометрия прямоугольная."
+    },
+    {
+      "id": "43",
+      "kind": "видео",
+      "author": "GetAClass - Physics in experiments",
+      "date": "02.06.2026",
+      "title": "Законы Рауля",
+      "url": "https://youtu.be/6cmqIt96afc",
+      "check": "Только [08], с. 76",
+      "note": "Теоретическое введение. Проверять ограничения идеальности. Съёмка опыта не подтверждена."
+    },
+    {
+      "id": "44",
+      "kind": "видео",
+      "author": "Science Sparks",
+      "date": "06.06.2023",
+      "title": "Cool a drink with ice and salt!",
+      "url": "https://www.youtube.com/shorts/UN92T9I2UL8",
+      "check": "Только [08], с. 76",
+      "note": "Демонстрация по названию. Для письменного протокола см. [37]. Их идентичность не установлена."
+    },
+    {
+      "id": "45",
+      "kind": "видео",
+      "author": "Museum of Science",
+      "date": "11.05.2023",
+      "title": "How to Cool Your Drinks FAST! / Everyday Awesome",
+      "url": "https://www.youtube.com/shorts/Afjk2BiZV1o",
+      "check": "Только [08], с. 76",
+      "note": "Короткий образовательный сюжет по заголовку. Масса и датчик неизвестны."
+    },
+    {
+      "id": "46",
+      "kind": "видео",
+      "author": "Павел Казаков",
+      "date": "27.11.2021",
+      "title": "Как охладить жидкость за 5 минут с помощью соли.",
+      "url": "https://www.youtube.com/shorts/Z1dxGs56T2E",
+      "check": "Только [08], с. 76",
+      "note": "Пять минут в заголовке не определяют ни длительность видео, ни достигнутую температуру."
+    },
+    {
+      "id": "47",
+      "kind": "видео",
+      "author": "Omni Calculator",
+      "date": "19.08.2021",
+      "title": "Salt and Ice Hack How to Cool Drinks / PART 3",
+      "url": "https://youtu.be/LOncvCP56Sg",
+      "check": "Только [08], с. 76",
+      "note": "Кандидат для демонстрации роли соли. Численного результата из заголовка получить нельзя."
+    },
+    {
+      "id": "48",
+      "kind": "видео",
+      "author": "MEL Chemistry",
+      "date": "11.03.2020",
+      "title": "Salt “freezer”",
+      "url": "https://youtu.be/IfNXXfNm_l0",
+      "check": "Только [08], с. 76",
+      "note": "Аналог охлаждающей смеси. Наличие закрытой банки и термометрии неизвестно."
+    },
+    {
+      "id": "49",
+      "kind": "обзор сезона",
+      "author": "SZhang0314 · USTC-AI Project",
+      "date": "14.08.2026",
+      "title": "IYPT 2027: A Study of the 40th International Young Physicists’ Tournament Problems",
+      "url": "https://github.com/SZhang0314/IYPT2027/blob/master/IYPT2027_Research_Report.md",
+      "check": "GitHub, §3.15 и библиография",
+      "note": "Англо-китайский обзор с заявленным участием ИИ. Есть параметры, но выход на −21 °C не обоснован балансом и рядами."
+    },
+    {
+      "id": "50",
+      "kind": "диссертация",
+      "author": "Daniel Matheus da Silva · USP",
+      "date": "2017",
+      "title": "Estudo da Contribuição de um Clube de Química para a formação do espírito científico",
+      "url": "https://teses.usp.br/teses/disponiveis/75/75134/tde-28022018-091214/publico/DanielMatheusdaSilvaoriginal.pdf#page=101",
+      "check": "Титул и приложение D, PDF с. 101 в индексе",
+      "note": "Задание о бытовом рецепте из льда, соли и спирта. Три минуты в инструкции не подтверждают температуру."
+    },
+    {
+      "id": "51",
+      "kind": "видео",
+      "author": "Jeff & Lauren Show",
+      "date": "26.08.2025",
+      "title": "Add salt to cooler ice to get drinks colder faster! #LaborDay #August #gettogether",
+      "url": "https://www.youtube.com/shorts/f_QbIdPD7gY",
+      "check": "Только [08], с. 76",
+      "note": "Бытовое утверждение о скорости. Контроль без соли и числа не подтверждены."
+    },
+    {
+      "id": "52",
+      "kind": "видео",
+      "author": "LEARN WITH SHEHARYAR",
+      "date": "15.02.2023",
+      "title": "Why does salt make ice colder? Learn this amazing phenomina with the help of a simple experiment.",
+      "url": "https://youtu.be/N45HVB6MXx8",
+      "check": "Только [08], с. 76",
+      "note": "По названию опыт с температурой льда. Неизвестно, измеряли ли напиток."
+    },
+    {
+      "id": "53",
+      "kind": "видео",
+      "author": "Дмитрий Компанец",
+      "date": "12.07.2017",
+      "title": "Как охладить пивко с помощью Соли и Уксуса.",
+      "url": "https://youtu.be/RKmyMdKk-Mk",
+      "check": "Только [08], с. 76",
+      "note": "Уксус нельзя отождествлять с этанолом. Для сравнения способов постановки вопроса, без данных."
+    },
+    {
+      "id": "54",
+      "kind": "видео",
+      "author": "Lifehack Busters",
+      "date": "12.02.2016",
+      "title": "Супер охлаждение воды солью и льдом - Лайфхак или Лайффак?",
+      "url": "https://youtu.be/2JajUXPPgi4",
+      "check": "Только [08], с. 77",
+      "note": "Проверка бытового приёма по заголовку. Нет подтверждения переохлаждения в физическом смысле."
+    },
+    {
+      "id": "55",
+      "kind": "видео",
+      "author": "LudVic",
+      "date": "27.07.2015",
+      "title": "Cool Drink in 3 Minutes / #Maker42",
+      "url": "https://youtu.be/_4M4Gh7I9RE",
+      "check": "Только [08], с. 77",
+      "note": "Другой адрес и год, чем [39]. Проверять длительность процесса и критерий готовности раздельно."
+    },
+    {
+      "id": "56",
+      "kind": "статья",
+      "author": "M. Conde, M. Rovere, P. Gallo",
+      "date": "2018",
+      "title": "Molecular dynamics simulations of freezing-point depression of TIP4P/2005 water in solution with NaCl",
+      "url": "https://doi.org/10.1016/j.molliq.2018.03.126",
+      "check": "Аннотация издателя",
+      "note": "Моделирование равновесия льда с раствором. Полезно для проверки принципа. Время охлаждения банки не рассчитано."
+    },
+    {
+      "id": "57",
+      "kind": "статья",
+      "author": "R. Lugo, L. Fournaison, J.-M. Chourot, J. Guilpart",
+      "date": "2002",
+      "title": "An excess function method to model the thermophysical properties of one-phase secondary refrigerants",
+      "url": "https://doi.org/10.1016/S0140-7007(01)00105-0",
+      "check": "Фрагмент издателя и [08]",
+      "note": "Выбор свойств для расчёта теплоотдачи, включая вязкость. Однофазное описание не учитывает таяние."
+    },
+    {
+      "id": "58",
+      "kind": "статья",
+      "author": "T. Kousksou, A. Jamil, Y. Zeraouli, J.-P. Dumas",
+      "date": "2007",
+      "title": "Equilibrium liquidus temperatures of binary mixtures from differential scanning calorimetry",
+      "url": "https://doi.org/10.1016/j.ces.2007.07.008",
+      "check": "Аннотация и фрагмент к рис. 1",
+      "note": "Восстановление ликвидуса по калориметрии. Диаграмма этанола опирается на Mellan, как и [29]. Не независимая эвтектика."
+    },
+    {
+      "id": "59",
+      "kind": "статья",
+      "author": "M. Grozdek и соавт.",
+      "date": "2009",
+      "title": "Experimental investigation of ice slurry heat transfer in horizontal tube",
+      "url": "https://doi.org/10.1016/j.ijrefrig.2009.01.014",
+      "check": "Аннотация и описание смеси",
+      "note": "Вода со спиртом и льдом в трубе, начальная точка замерзания −4,4 °C. Эффект зависит от течения и доли льда. Иная геометрия."
+    },
+    {
+      "id": "60",
+      "kind": "пособие",
+      "author": "H. Föll · Universität Kiel",
+      "date": "б. г.",
+      "title": "Phase Diagram of Salt Water",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_6/illustr/i6_2_2.pdf#page=1",
+      "check": "Диаграмма в индексе, PDF с. 1",
+      "note": "Шкалы % NaCl и °C. Участки жидкость и лёд, горизонталь −21,1 °C. Для чисел предпочтительны [24, 27]."
+    }
+  ],
+  "queries": [
+    [
+      "ca1",
+      "site:caypt.org \"Cold drink\" ice resources"
+    ],
+    [
+      "iy",
+      "\"IYPT 2027\" \"cold drink\" solution presentation video"
+    ],
+    [
+      "ru",
+      "ТЮФ 2027 \"охлаждение напитка\" решение 15 доклад"
+    ],
+    [
+      "kit",
+      "IYPT Reference kit 2027 \"cold drink\" nzypt gypt"
+    ],
+    [
+      "ref",
+      "site:kit.ilyam.org 2027 Cold drink IYPT pdf"
+    ],
+    [
+      "cn",
+      "IYPT 2027 冷饮 降温 冰 盐 酒精 实验 15 冷却饮料"
+    ],
+    [
+      "de",
+      "GYPT 2027 kaltes Getränk Eis Salz Abkühlung Getränkedosen Temperaturverlauf Versuch"
+    ],
+    [
+      "tern",
+      "NaCl water ethanol ice liquidus ternary freezing point salt equilibrium ethanol sodium chloride measurements freezing temperature"
+    ],
+    [
+      "rot",
+      "rapid cooling beverage spinning cans ice water experiment cooling rates journal heat transfer beer rotating"
+    ],
+    [
+      "salt",
+      "cooling beer ice salt water experiment cans graph temperature minutes science drinks ice bath thermocouple"
+    ],
+    [
+      "a",
+      "site:youtube.com/watch \"IYPT 2027 - 15 Cold Drink\" Sweden"
+    ],
+    [
+      "rut",
+      "site:rutube.ru ТЮФ 2027 \"охлаждение напитка\" 15"
+    ],
+    [
+      "vk",
+      "site:vk.com \"охлаждение напитка\" ТЮФ 2027 видео"
+    ],
+    [
+      "ef",
+      "freezing points aqueous ethanol data table freezing point ethanol mass percent measurements DSC freezing ice liquidus"
+    ],
+    [
+      "ar",
+      "site:arxiv.org cooling beer cans drinks cooling ice bath"
+    ],
+    [
+      "b",
+      "site:youtube.com \"Cold drink\" \"Competition Materials\" IYPT 2027"
+    ],
+    [
+      "br",
+      "ice hydrohalite NaCl 23.3 eutectic phase diagram figure freezing brine open access ice phase diagram"
+    ],
+    [
+      "d",
+      "site:youtube.com \"Coldest Bath or Fastest Cooling\" IYPT"
+    ],
+    [
+      "heat",
+      "\"ice consistency\" sodium chloride cooling speed heat stroke full text ice temperature additives figure"
+    ],
+    [
+      "saf",
+      "site:cdc.gov niosh ethyl alcohol flash point ethanol"
+    ],
+    [
+      "ed",
+      "\"freezing-point depression\" \"ice cream\" common salts 2022 doi"
+    ],
+    [
+      "saf2",
+      "site:edu ice salt bath frostbite gloves laboratory safety cold baths"
+    ],
+    [
+      "can",
+      "academic journal experimental cooling beverage cans ice bath temperature beer natural convection can cooling aluminum doi heat transfer"
+    ],
+    [
+      "sa",
+      "\"thermodynamics of the salting effect\" ethanol 1978 NaCl doi"
+    ],
+    [
+      "eth",
+      "ice growth ethanol water solution phase diagram liquidus melting temperature ethanol ice DSC data figure ethanol percent ice slurry doi"
+    ],
+    [
+      "vs",
+      "site:youtube.com \"Как замерзает антифриз\" GetAClass"
+    ],
+    [
+      "per",
+      "\"Salting out of alcohols\" freezing alkali halides ethanol abstract"
+    ],
+    [
+      "li",
+      "ethanol water \"freezing point\" 10 wt% ethanol table freezing ice slurry liquidus Melinder pdf"
+    ],
+    [
+      "tk",
+      "\"The Freezing Process\" ethanol propanol phase diagrams Takaizumi methanol DSC metastable"
+    ],
+    [
+      "bod",
+      "Bodnar 1993 1.78 0.0442 freezing point 23.2 NaCl revised pdf"
+    ],
+    [
+      "ch",
+      "site:dxhx.pku.edu.cn 201804041 稀 强电解质 凝固点"
+    ],
+    [
+      "cez",
+      "\"Description of Ice Slurry\" ethanol abstract enthalpy"
+    ],
+    [
+      "v",
+      "site:youtube.com \"Cool a drink with ice and salt!\" Science Sparks"
+    ],
+    [
+      "pt",
+      "resfriamento latas cerveja gelo sal álcool temperatura tempo experimento curva artigo mistura frigorífica"
+    ],
+    [
+      "tri",
+      "\"ethanol\" \"sodium chloride\" \"freezing points\" ethanol aqueous NaCl ternary freezing point depression measured cryoscopy ethanol water NaCl phase equilibrium salt"
+    ],
+    [
+      "sch",
+      "site:scholar.google.com \"Thermal performance of aluminum and glass beer bottles\" Crossref"
+    ],
+    [
+      "bon",
+      "site:edu latent heat fusion ice 334 4186 heat capacity water ice 2100"
+    ],
+    [
+      "cal",
+      "site:nist.gov ice point thermometer calibration crushed ice water distilled thermometer immersion"
+    ],
+    [
+      "it",
+      "\"raffreddamento\" lattina ghiaccio sale temperatura birra esperimento grafico"
+    ],
+    [
+      "hy",
+      "NaCl water hydrohalite \"23.3\" \"21.1\" eutectic phase diagram open access NaCl ice DOI measured"
+    ],
+    [
+      "ice",
+      "site:edu ice salt frostbite challenge skin injury ice salt"
+    ],
+    [
+      "hyd",
+      "\"Metastable eutectic melting\" DOI authors NaCl 2017"
+    ],
+    [
+      "b2",
+      "\"calibration of temperature measurement systems installed in buildings\" author date 153"
+    ],
+    [
+      "ent",
+      "water ethanol exothermic mixing enthalpy negative experiment ethanol water university demonstration"
+    ],
+    [
+      "so",
+      "\"solubility\" NaCl ethanol water ternary mixture NaCl ethanol water 298 solubility experiment NIST ThermoML"
+    ],
+    [
+      "n",
+      "site:youtube.com IYPT 2027 cold drink 15 experiment cooling salt -Bai -Sweden"
+    ],
+    [
+      "vid",
+      "site:youtube.com \"Salt and Ice Hack\" Omni calculator drinks 2021"
+    ],
+    [
+      "c2",
+      "site:crossref.org \"cooling\" ice water cans 10.1080/01457630801922535"
+    ],
+    [
+      "de2",
+      "Bierdosen Eis Salz Temperatur Zeit Messungen Kältemischung Bier kühlen Versuch Temperatur nach Minuten Tabelle"
+    ],
+    [
+      "sb",
+      "site:sciencebuddies.org fastest way cool soda ice bath temperature experiment"
+    ],
+    [
+      "irl",
+      "site:youtube.com \"Esperimento Ghiaccio e Sale (Raffredda Bibite)\" By:"
+    ],
+    [
+      "ban",
+      "site:edu soda can cooling salt ice water experiment data degrees temperature minutes graph soda can ice rotation"
+    ],
+    [
+      "sci",
+      "site:science-sparks.com how cool drink ice salt temperature results"
+    ],
+    [
+      "fr",
+      "refroidir canette glace sel température courbe mesures expérience refroidissement bière glaçons"
+    ],
+    [
+      "fr2",
+      "site:culturesciencesphysique.ens-lyon.fr \"canette\" \"glace pilée\" cool can refroidissement"
+    ],
+    [
+      "fr3",
+      "\"Comment réfrigérer une canette\" trois minutes auteurs olympiades 2024"
+    ],
+    [
+      "rus",
+      "\"лед\" \"спирт\" \"NaCl\" вода этанол тройной системы кристаллизации температура замерзания диаграмма этиловый спирт хлорид натрия лед"
+    ],
+    [
+      "tr",
+      "site:edu overall heat transfer coefficient resistances convection wall 1/h MIT heat transfer"
+    ],
+    [
+      "nzy",
+      "\"NZYPT\" \"cold drink\" 2027 report physics solution pdf -problems"
+    ],
+    [
+      "fr4",
+      "site:culturesciencesphysique.ens-lyon.fr \"canette\" \"Figure\" température temps glaçons courbe refroidissement 6 glaçons minutes"
+    ],
+    [
+      "zh",
+      "site:bilibili.com IYPT 2027 15 冰 盐 冷饮 饮料 冷却 酒精"
+    ],
+    [
+      "an",
+      "water maximum density 4 C inversion natural convection cooling water cylindrical enclosure experiment near freezing doi"
+    ],
+    [
+      "old",
+      "site:iypt.org problems archive cooling drink ice bottle IYPT previous problems cooling water"
+    ],
+    [
+      "an2",
+      "\"Transient natural convection of water near its density extremum\" author 1992 90253 doi"
+    ],
+    [
+      "auth",
+      "\"Transient natural convection of water near its density extremum\" Braga author 861 875 citation 1992 authors rectangular cavity"
+    ],
+    [
+      "liq2",
+      "\"ice\" \"NaCl\" \"ethanol\" ternary water system liquidus curve freezing brine concentrations ethanol \"subzero\" phase equilibria beer ternary"
+    ],
+    [
+      "es",
+      "\"hielo\" \"sal\" \"alcohol\" enfriar bebidas experimento temperatura \"latas\" minutos medición termómetro PDF"
+    ],
+    [
+      "salteth",
+      "\"freezing point\" \"NaCl\" \"ethanol\" ternary solutions aqueous freezing point data alcohol cryoscopic Desnoyers NaCl ethanol \"freezing temperature\""
+    ],
+    [
+      "caip",
+      "\"gelo\" \"sal\" \"álcool\" mistura frigorífica refrigerante temperatura experimento gráfico tempo garrafa \"álcool\" site:edu.br"
+    ],
+    [
+      "gelo",
+      "\"gelo\" \"sal\" \"álcool\" latinhas resfriamento experimento temperatura cerveja \"minutos\" site:edu.br OR site:br gelo álcool sal mistura frigorífica medida"
+    ],
+    [
+      "prog",
+      "\"cold drink\" \"IYPT\" 15 solutions .pdf pptx 2027 cold drink report presentation site:iypt.org OR site:iypt.ru OR site:github.com OR site:zenodo.org"
+    ],
+    [
+      "trap",
+      "site:riut.utfpr.edu.br \"gelo\" \"sal\" \"álcool\" trap temperatura \"LD_COEAM_2016_2_01\""
+    ],
+    [
+      "gh",
+      "site:github.com/SZhang0314/IYPT2027 \"冷饮\" 酒精 冰 实验 15 冷却"
+    ],
+    [
+      "usp",
+      "site:teses.usp.br \"Daniel Matheus da Silva\" gelo propriedades 2017 bebidas química sal 75134"
+    ],
+    [
+      "luc",
+      "site:repositorio.ifg.edu.br Luciana Cândido e Silva \"álcool\" \"cerveja\" temperatura sal gelo experimento"
+    ],
+    [
+      "iceeth",
+      "\"ethanol\" \"ice slurry\" heat capacity measurements ethanol ice fraction temperatures experimental melting enthalpy water ethanol ice slurry experiment ice mass fraction DSC article"
+    ],
+    [
+      "alc",
+      "\"ice slurry\" \"ethanol\" experimental phase diagram water ethanol viscosity ice growth ethanol water solutions ice crystal growth ethanol concentration DOI ethanol water ice growth rates"
+    ],
+    [
+      "freez",
+      "site:melscience.com salt freezer ice NaCl explanation salt temperature MEL"
+    ],
+    [
+      "lugo",
+      "\"An excess function method\" Lugo water ethanol thermophysical properties simulated abstract 2002"
+    ],
+    [
+      "conde",
+      "\"Molecular dynamics simulations of freezing-point depression\" Conde NaCl TIP4P abstract freezing"
+    ],
+    [
+      "aps",
+      "site:aps.org \"Getting Salty\" freezing temperature ice"
+    ],
+    [
+      "lib",
+      "site:chem.libretexts.org \"13.9: Freezing Point Depression and Boiling Point Elevation\" 1.86 Agnew"
+    ],
+    [
+      "kiel",
+      "site:tf.uni-kiel.de \"Phase Diagram of Salt Water\" Föll eutectic"
+    ],
+    [
+      "eea",
+      "\"Equilibrium liquidus temperatures of binary mixtures\" authors doi Kousksou 2007"
+    ],
+    [
+      "alca",
+      "\"Experimental investigation of ice slurry heat transfer in horizontal tube\" 10.1016 authors ice 2009"
+    ]
+  ],
+  "access": {
+    "18": "https://escholarship.org/content/qt0qx489x2/qt0qx489x2.pdf",
+    "19": "https://openurl.ebsco.com/contentitem/gcd%3A31393702?crl=f&id=ebsco%3Agcd%3A31393702&jrnl=01457632&sid=ebsco%3Aplink%3Acrawler-gcd",
+    "20": "https://pubmed.ncbi.nlm.nih.gov/36277356/",
+    "21": "https://www.dxhx.pku.edu.cn/CN/abstract/article/1000-8438/34785",
+    "22": "https://www.tandfonline.com/doi/full/10.1080/00986440802484507",
+    "23": "https://pages.uoregon.edu/chendon/coffee_literature/old_literature/1997%20J.%20Sol.%20Chem.%2C%20Alcohol%20freezing%20in%20water.pdf#page=1",
+    "24": "https://www.academia.edu/9490255/Revised_equation_and_table_for_determining_the_freezing_point_depression_of_H2O_Nacl_solutions",
+    "25": "https://www.researchgate.net/publication/237857443_Thermodynamics_of_the_salting_effect_free_energies_enthalpies_entropies_heat_capacities_and_volumes_of_the_ternary_systems_electrolyte-alcohol-water_at_25_C",
+    "26": "https://documentsdelivered.com/source/001/397/001397512.php",
+    "27": "https://trc.nist.gov/ThermoML/10.1016/j.tca.2016.12.004.html",
+    "28": "https://trc.nist.gov/ThermoML/10.1021/je049782s.html",
+    "31": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience153.pdf#page=29",
+    "42": "https://www.sciencedirect.com/science/article/abs/pii/001793109290253O",
+    "56": "https://www.sciencedirect.com/science/article/pii/S0167732218301843",
+    "57": "https://www.sciencedirect.com/science/article/pii/S0140700701001050",
+    "58": "https://www.sciencedirect.com/science/article/pii/S0009250907005258",
+    "59": "https://www.sciencedirect.com/science/article/pii/S0140700709000206"
+  }
+}
